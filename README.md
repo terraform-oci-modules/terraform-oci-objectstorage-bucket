@@ -2,8 +2,6 @@
 
 Terraform module which creates Object Storage Bucket resources on Oracle Cloud Infrastructure (OCI).
 
-Designed to be familiar to users of the [terraform-aws-modules/s3-bucket/aws](https://github.com/terraform-aws-modules/terraform-aws-s3-bucket) module - same variable naming conventions, same file structure, same developer experience.
-
 Available on the [Terraform Registry](https://registry.terraform.io/modules/terraform-oci-modules/objectstorage-bucket/oci) and the [OpenTofu Registry](https://search.opentofu.org/module/terraform-oci-modules/objectstorage-bucket/oci). The same `source` works with `terraform init` and `tofu init`.
 
 ## Usage
@@ -138,7 +136,9 @@ the global maps.
 
 Each example ships with a [`terraform test`](https://developer.hashicorp.com/terraform/language/tests) file that applies real OCI resources, asserts key outputs, then destroys on completion. See [docs/testing.md](docs/testing.md) for prerequisites, OCI auth setup, and how to run the tests.
 
-## AWS to OCI feature parity
+## Coming from AWS
+
+Designed to be familiar to users of the [terraform-aws-modules/s3-bucket/aws](https://github.com/terraform-aws-modules/terraform-aws-s3-bucket) module - same variable naming conventions, same file structure, same developer experience.
 
 See [docs/feature_parity.md](docs/feature_parity.md) for the full comparison against
 `terraform-aws-modules/s3-bucket/aws`: feature, variable and output mapping, what is not
@@ -146,7 +146,7 @@ applicable to OCI, and what is not yet implemented.
 
 ## Related Projects
 
-### Official Oracle module
+### Other OCI modules
 
 Oracle does not publish a standalone Object Storage Terraform module. Bucket
 provisioning is typically done with raw `oci_objectstorage_bucket` resources
