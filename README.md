@@ -4,6 +4,8 @@ Terraform module which creates Object Storage Bucket resources on Oracle Cloud I
 
 Designed to be familiar to users of the [terraform-aws-modules/s3-bucket/aws](https://github.com/terraform-aws-modules/terraform-aws-s3-bucket) module - same variable naming conventions, same file structure, same developer experience.
 
+Available on the [Terraform Registry](https://registry.terraform.io/modules/terraform-oci-modules/objectstorage-bucket/oci) and the [OpenTofu Registry](https://search.opentofu.org/module/terraform-oci-modules/objectstorage-bucket/oci). The same `source` works with `terraform init` and `tofu init`.
+
 ## Usage
 
 ```hcl
